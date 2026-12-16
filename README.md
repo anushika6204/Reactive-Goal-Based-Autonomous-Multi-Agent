@@ -1,4 +1,4 @@
-# Topic 7 Agent Architectures
+# Agent Architectures
 
 This project implements and benchmarks four required agent architectures plus a
 utility-based stretch agent in a shared 5x5 grid world.

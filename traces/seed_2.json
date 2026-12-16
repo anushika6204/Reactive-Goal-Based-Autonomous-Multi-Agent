@@ -1,0 +1,131 @@
+{
+  "ok": true,
+  "steps": 25,
+  "log": [
+    {
+      "step": "move right",
+      "result": "at (1, 0)"
+    },
+    {
+      "step": "move down",
+      "result": "at (1, 1)"
+    },
+    {
+      "step": "pick",
+      "result": "picked blue_key"
+    },
+    {
+      "step": "move right",
+      "result": "at (2, 1)"
+    },
+    {
+      "step": "move right",
+      "result": "at (3, 1)"
+    },
+    {
+      "step": "move right",
+      "result": "at (4, 1)"
+    },
+    {
+      "step": "pick",
+      "result": "sensor error: try again"
+    },
+    {
+      "step": "retry 1 pick",
+      "result": "picked red_key"
+    },
+    {
+      "step": "move down",
+      "result": "sensor error: try again"
+    },
+    {
+      "step": "retry 1 move down",
+      "result": "sensor error: try again"
+    },
+    {
+      "step": "retry 2 move down",
+      "result": "at (4, 2)"
+    },
+    {
+      "step": "move down",
+      "result": "sensor error: try again"
+    },
+    {
+      "step": "retry 1 move down",
+      "result": "at (4, 3)"
+    },
+    {
+      "step": "move down",
+      "result": "at (4, 4)"
+    },
+    {
+      "step": "move left",
+      "result": "at (3, 4)"
+    },
+    {
+      "step": "move left",
+      "result": "at (2, 4)"
+    },
+    {
+      "step": "move left",
+      "result": "sensor error: try again"
+    },
+    {
+      "step": "retry 1 move left",
+      "result": "at (1, 4)"
+    },
+    {
+      "step": "move left",
+      "result": "at (0, 4)"
+    },
+    {
+      "step": "pick",
+      "result": "picked parcel"
+    },
+    {
+      "step": "move right",
+      "result": "at (1, 4)"
+    },
+    {
+      "step": "move right",
+      "result": "at (2, 4)"
+    },
+    {
+      "step": "move right",
+      "result": "at (3, 4)"
+    },
+    {
+      "step": "move right",
+      "result": "at (4, 4)"
+    },
+    {
+      "step": "drop",
+      "result": "DELIVERED"
+    }
+  ],
+  "fault_seen": true,
+  "fault_recovered": true,
+  "blocked_at": null,
+  "plan": [
+    "move right",
+    "move down",
+    "pick",
+    "move right",
+    "move right",
+    "move right",
+    "pick",
+    "move down",
+    "move down",
+    "move down",
+    "move left",
+    "move left",
+    "move left",
+    "move left",
+    "pick",
+    "move right",
+    "move right",
+    "move right",
+    "move right",
+    "drop"
+  ]
+}

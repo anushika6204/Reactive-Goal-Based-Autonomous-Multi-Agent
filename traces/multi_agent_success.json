@@ -1,0 +1,309 @@
+{
+  "ok": true,
+  "rounds": 20,
+  "messages": [
+    {
+      "from": "scout",
+      "to": "planner",
+      "content": "agent=(0, 0) energy=30 keys=[] carrying=None items={(1, 1): 'blue_key', (4, 1): 'red_key', (0, 4): 'parcel'} doors={(2, 2): 'blue', (3, 3): 'red'} goal=(4, 4)"
+    },
+    {
+      "from": "planner",
+      "to": "actor",
+      "content": "move right"
+    },
+    {
+      "from": "actor",
+      "to": "planner",
+      "content": "result: at (1, 0)"
+    },
+    {
+      "from": "scout",
+      "to": "planner",
+      "content": "agent=(1, 0) energy=29 keys=[] carrying=None items={(1, 1): 'blue_key', (4, 1): 'red_key', (0, 4): 'parcel'} doors={(2, 2): 'blue', (3, 3): 'red'} goal=(4, 4)"
+    },
+    {
+      "from": "planner",
+      "to": "actor",
+      "content": "move down"
+    },
+    {
+      "from": "actor",
+      "to": "planner",
+      "content": "result: at (1, 1)"
+    },
+    {
+      "from": "scout",
+      "to": "planner",
+      "content": "agent=(1, 1) energy=28 keys=[] carrying=None items={(1, 1): 'blue_key', (4, 1): 'red_key', (0, 4): 'parcel'} doors={(2, 2): 'blue', (3, 3): 'red'} goal=(4, 4)"
+    },
+    {
+      "from": "planner",
+      "to": "actor",
+      "content": "pick"
+    },
+    {
+      "from": "actor",
+      "to": "planner",
+      "content": "result: picked blue_key"
+    },
+    {
+      "from": "scout",
+      "to": "planner",
+      "content": "agent=(1, 1) energy=27 keys=['blue_key'] carrying=None items={(4, 1): 'red_key', (0, 4): 'parcel'} doors={(2, 2): 'blue', (3, 3): 'red'} goal=(4, 4)"
+    },
+    {
+      "from": "planner",
+      "to": "actor",
+      "content": "move right"
+    },
+    {
+      "from": "actor",
+      "to": "planner",
+      "content": "result: at (2, 1)"
+    },
+    {
+      "from": "scout",
+      "to": "planner",
+      "content": "agent=(2, 1) energy=26 keys=['blue_key'] carrying=None items={(4, 1): 'red_key', (0, 4): 'parcel'} doors={(2, 2): 'blue', (3, 3): 'red'} goal=(4, 4)"
+    },
+    {
+      "from": "planner",
+      "to": "actor",
+      "content": "move right"
+    },
+    {
+      "from": "actor",
+      "to": "planner",
+      "content": "result: at (3, 1)"
+    },
+    {
+      "from": "scout",
+      "to": "planner",
+      "content": "agent=(3, 1) energy=25 keys=['blue_key'] carrying=None items={(4, 1): 'red_key', (0, 4): 'parcel'} doors={(2, 2): 'blue', (3, 3): 'red'} goal=(4, 4)"
+    },
+    {
+      "from": "planner",
+      "to": "actor",
+      "content": "move right"
+    },
+    {
+      "from": "actor",
+      "to": "planner",
+      "content": "result: at (4, 1)"
+    },
+    {
+      "from": "scout",
+      "to": "planner",
+      "content": "agent=(4, 1) energy=24 keys=['blue_key'] carrying=None items={(4, 1): 'red_key', (0, 4): 'parcel'} doors={(2, 2): 'blue', (3, 3): 'red'} goal=(4, 4)"
+    },
+    {
+      "from": "planner",
+      "to": "actor",
+      "content": "pick"
+    },
+    {
+      "from": "actor",
+      "to": "planner",
+      "content": "result: picked red_key"
+    },
+    {
+      "from": "scout",
+      "to": "planner",
+      "content": "agent=(4, 1) energy=22 keys=['blue_key', 'red_key'] carrying=None items={(0, 4): 'parcel'} doors={(2, 2): 'blue', (3, 3): 'red'} goal=(4, 4)"
+    },
+    {
+      "from": "planner",
+      "to": "actor",
+      "content": "move left"
+    },
+    {
+      "from": "actor",
+      "to": "planner",
+      "content": "result: at (3, 1)"
+    },
+    {
+      "from": "scout",
+      "to": "planner",
+      "content": "agent=(3, 1) energy=19 keys=['blue_key', 'red_key'] carrying=None items={(0, 4): 'parcel'} doors={(2, 2): 'blue', (3, 3): 'red'} goal=(4, 4)"
+    },
+    {
+      "from": "planner",
+      "to": "actor",
+      "content": "move left"
+    },
+    {
+      "from": "actor",
+      "to": "planner",
+      "content": "result: at (2, 1)"
+    },
+    {
+      "from": "scout",
+      "to": "planner",
+      "content": "agent=(2, 1) energy=17 keys=['blue_key', 'red_key'] carrying=None items={(0, 4): 'parcel'} doors={(2, 2): 'blue', (3, 3): 'red'} goal=(4, 4)"
+    },
+    {
+      "from": "planner",
+      "to": "actor",
+      "content": "move left"
+    },
+    {
+      "from": "actor",
+      "to": "planner",
+      "content": "result: at (1, 1)"
+    },
+    {
+      "from": "scout",
+      "to": "planner",
+      "content": "agent=(1, 1) energy=16 keys=['blue_key', 'red_key'] carrying=None items={(0, 4): 'parcel'} doors={(2, 2): 'blue', (3, 3): 'red'} goal=(4, 4)"
+    },
+    {
+      "from": "planner",
+      "to": "actor",
+      "content": "move left"
+    },
+    {
+      "from": "actor",
+      "to": "planner",
+      "content": "result: at (0, 1)"
+    },
+    {
+      "from": "scout",
+      "to": "planner",
+      "content": "agent=(0, 1) energy=15 keys=['blue_key', 'red_key'] carrying=None items={(0, 4): 'parcel'} doors={(2, 2): 'blue', (3, 3): 'red'} goal=(4, 4)"
+    },
+    {
+      "from": "planner",
+      "to": "actor",
+      "content": "move down"
+    },
+    {
+      "from": "actor",
+      "to": "planner",
+      "content": "result: at (0, 2)"
+    },
+    {
+      "from": "scout",
+      "to": "planner",
+      "content": "agent=(0, 2) energy=14 keys=['blue_key', 'red_key'] carrying=None items={(0, 4): 'parcel'} doors={(2, 2): 'blue', (3, 3): 'red'} goal=(4, 4)"
+    },
+    {
+      "from": "planner",
+      "to": "actor",
+      "content": "move down"
+    },
+    {
+      "from": "actor",
+      "to": "planner",
+      "content": "result: at (0, 3)"
+    },
+    {
+      "from": "scout",
+      "to": "planner",
+      "content": "agent=(0, 3) energy=12 keys=['blue_key', 'red_key'] carrying=None items={(0, 4): 'parcel'} doors={(2, 2): 'blue', (3, 3): 'red'} goal=(4, 4)"
+    },
+    {
+      "from": "planner",
+      "to": "actor",
+      "content": "move down"
+    },
+    {
+      "from": "actor",
+      "to": "planner",
+      "content": "result: at (0, 4)"
+    },
+    {
+      "from": "scout",
+      "to": "planner",
+      "content": "agent=(0, 4) energy=11 keys=['blue_key', 'red_key'] carrying=None items={(0, 4): 'parcel'} doors={(2, 2): 'blue', (3, 3): 'red'} goal=(4, 4)"
+    },
+    {
+      "from": "planner",
+      "to": "actor",
+      "content": "pick"
+    },
+    {
+      "from": "actor",
+      "to": "planner",
+      "content": "result: picked parcel"
+    },
+    {
+      "from": "scout",
+      "to": "planner",
+      "content": "agent=(0, 4) energy=10 keys=['blue_key', 'red_key'] carrying=parcel items={} doors={(2, 2): 'blue', (3, 3): 'red'} goal=(4, 4)"
+    },
+    {
+      "from": "planner",
+      "to": "actor",
+      "content": "move right"
+    },
+    {
+      "from": "actor",
+      "to": "planner",
+      "content": "result: at (1, 4)"
+    },
+    {
+      "from": "scout",
+      "to": "planner",
+      "content": "agent=(1, 4) energy=9 keys=['blue_key', 'red_key'] carrying=parcel items={} doors={(2, 2): 'blue', (3, 3): 'red'} goal=(4, 4)"
+    },
+    {
+      "from": "planner",
+      "to": "actor",
+      "content": "move right"
+    },
+    {
+      "from": "actor",
+      "to": "planner",
+      "content": "result: at (2, 4)"
+    },
+    {
+      "from": "scout",
+      "to": "planner",
+      "content": "agent=(2, 4) energy=8 keys=['blue_key', 'red_key'] carrying=parcel items={} doors={(2, 2): 'blue', (3, 3): 'red'} goal=(4, 4)"
+    },
+    {
+      "from": "planner",
+      "to": "actor",
+      "content": "move right"
+    },
+    {
+      "from": "actor",
+      "to": "planner",
+      "content": "result: at (3, 4)"
+    },
+    {
+      "from": "scout",
+      "to": "planner",
+      "content": "agent=(3, 4) energy=7 keys=['blue_key', 'red_key'] carrying=parcel items={} doors={(2, 2): 'blue', (3, 3): 'red'} goal=(4, 4)"
+    },
+    {
+      "from": "planner",
+      "to": "actor",
+      "content": "move right"
+    },
+    {
+      "from": "actor",
+      "to": "planner",
+      "content": "result: at (4, 4)"
+    },
+    {
+      "from": "scout",
+      "to": "planner",
+      "content": "agent=(4, 4) energy=6 keys=['blue_key', 'red_key'] carrying=parcel items={} doors={(2, 2): 'blue', (3, 3): 'red'} goal=(4, 4)"
+    },
+    {
+      "from": "planner",
+      "to": "actor",
+      "content": "drop"
+    },
+    {
+      "from": "actor",
+      "to": "planner",
+      "content": "result: DELIVERED"
+    }
+  ],
+  "fault_seen": true,
+  "fault_recovered": true,
+  "steps": 25
+}

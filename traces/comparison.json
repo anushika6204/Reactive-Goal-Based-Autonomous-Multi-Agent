@@ -1,0 +1,98 @@
+{
+  "seed_1": {
+    "Reactive": {
+      "success_rate": 0.0,
+      "mean_steps": 15,
+      "usd_per_task": 0.0,
+      "recovery_rate": 0.0
+    },
+    "Goal-based": {
+      "success_rate": 1.0,
+      "mean_steps": 24,
+      "usd_per_task": 0.00015,
+      "recovery_rate": 1.0
+    },
+    "Autonomous": {
+      "success_rate": 1.0,
+      "mean_steps": 24,
+      "usd_per_task": 0.00015,
+      "recovery_rate": 1.0
+    },
+    "Multi-agent": {
+      "success_rate": 1.0,
+      "mean_steps": 24,
+      "usd_per_task": 0.0012,
+      "recovery_rate": 1.0
+    },
+    "Utility": {
+      "success_rate": 1.0,
+      "mean_steps": 11,
+      "usd_per_task": 0.0,
+      "recovery_rate": 0.0
+    }
+  },
+  "seed_2": {
+    "Reactive": {
+      "success_rate": 0.0,
+      "mean_steps": 7,
+      "usd_per_task": 0.0,
+      "recovery_rate": 0.0
+    },
+    "Goal-based": {
+      "success_rate": 1.0,
+      "mean_steps": 25,
+      "usd_per_task": 0.00015,
+      "recovery_rate": 1.0
+    },
+    "Autonomous": {
+      "success_rate": 1.0,
+      "mean_steps": 25,
+      "usd_per_task": 0.00015,
+      "recovery_rate": 1.0
+    },
+    "Multi-agent": {
+      "success_rate": 1.0,
+      "mean_steps": 25,
+      "usd_per_task": 0.0012,
+      "recovery_rate": 1.0
+    },
+    "Utility": {
+      "success_rate": 1.0,
+      "mean_steps": 25,
+      "usd_per_task": 0.0,
+      "recovery_rate": 0.0
+    }
+  },
+  "seed_3": {
+    "Reactive": {
+      "success_rate": 0.0,
+      "mean_steps": 8,
+      "usd_per_task": 0.0,
+      "recovery_rate": 0.0
+    },
+    "Goal-based": {
+      "success_rate": 0.0,
+      "mean_steps": 28,
+      "usd_per_task": 0.00015,
+      "recovery_rate": 0.0
+    },
+    "Autonomous": {
+      "success_rate": 0.0,
+      "mean_steps": 31,
+      "usd_per_task": 0.00015,
+      "recovery_rate": 0.0
+    },
+    "Multi-agent": {
+      "success_rate": 0.0,
+      "mean_steps": 28,
+      "usd_per_task": 0.0012,
+      "recovery_rate": 0.0
+    },
+    "Utility": {
+      "success_rate": 1.0,
+      "mean_steps": 15,
+      "usd_per_task": 0.0,
+      "recovery_rate": 0.0
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "ok": false,
+  "revisions": 3,
+  "steps": 31,
+  "history": [
+    {
+      "revision": 0,
+      "plan": [
+        "move right",
+        "move right",
+        "move right",
+        "move right",
+        "pick",
+        "move down",
+        "move down",
+        "pick",
+        "move down",
+        "move down",
+        "move left",
+        "move left",
+        "move left",
+        "move left",
+        "pick",
+        "move right",
+        "move right",
+        "pick",
+        "move right",
+        "move right",
+        "drop"
+      ],
+      "ok": false,
+      "blocked_at": "drop",
+      "critique": "Action drop failed: update plan from current state."
+    },
+    {
+      "revision": 1,
+      "plan": [
+        "move up",
+        "move left",
+        "move left",
+        "move left",
+        "drop"
+      ],
+      "ok": false,
+      "blocked_at": "move up",
+      "critique": "Movement failure: re-route without crossed blocked door."
+    },
+    {
+      "revision": 2,
+      "plan": [
+        "move up",
+        "move left",
+        "move left",
+        "move left",
+        "drop"
+      ],
+      "ok": false,
+      "blocked_at": "move up",
+      "critique": "Movement failure: re-route without crossed blocked door."
+    },
+    {
+      "revision": 3,
+      "plan": [
+        "move up",
+        "move left",
+        "move left",
+        "move left",
+        "drop"
+      ],
+      "ok": false,
+      "blocked_at": "move up",
+      "critique": "Movement failure: re-route without crossed blocked door."
+    }
+  ],
+  "fault_seen": true,
+  "fault_recovered": false
+}

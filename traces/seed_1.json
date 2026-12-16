@@ -1,0 +1,64 @@
+{
+  "ok": false,
+  "steps": 15,
+  "log": [
+    {
+      "percept": "agent=(0, 0) energy=30 keys=[] carrying=None items={(1, 4): 'red_key', (4, 0): 'parcel'} doors={(3, ",
+      "result": "at (1, 0)"
+    },
+    {
+      "percept": "agent=(1, 0) energy=29 keys=[] carrying=None items={(1, 4): 'red_key', (4, 0): 'parcel'} doors={(3, ",
+      "result": "at (1, 1)"
+    },
+    {
+      "percept": "agent=(1, 1) energy=28 keys=[] carrying=None items={(1, 4): 'red_key', (4, 0): 'parcel'} doors={(3, ",
+      "result": "at (1, 2)"
+    },
+    {
+      "percept": "agent=(1, 2) energy=27 keys=[] carrying=None items={(1, 4): 'red_key', (4, 0): 'parcel'} doors={(3, ",
+      "result": "at (1, 3)"
+    },
+    {
+      "percept": "agent=(1, 3) energy=26 keys=[] carrying=None items={(1, 4): 'red_key', (4, 0): 'parcel'} doors={(3, ",
+      "result": "at (1, 4)"
+    },
+    {
+      "percept": "agent=(1, 4) energy=25 keys=[] carrying=None items={(1, 4): 'red_key', (4, 0): 'parcel'} doors={(3, ",
+      "result": "picked red_key"
+    },
+    {
+      "percept": "agent=(1, 4) energy=24 keys=['red_key'] carrying=None items={(4, 0): 'parcel'} doors={(3, 3): 'red'}",
+      "result": "at (2, 4)"
+    },
+    {
+      "percept": "agent=(2, 4) energy=23 keys=['red_key'] carrying=None items={(4, 0): 'parcel'} doors={(3, 3): 'red'}",
+      "result": "at (3, 4)"
+    },
+    {
+      "percept": "agent=(3, 4) energy=22 keys=['red_key'] carrying=None items={(4, 0): 'parcel'} doors={(3, 3): 'red'}",
+      "result": "at (4, 4)"
+    },
+    {
+      "percept": "agent=(4, 4) energy=20 keys=['red_key'] carrying=None items={(4, 0): 'parcel'} doors={(3, 3): 'red'}",
+      "result": "at (4, 3)"
+    },
+    {
+      "percept": "agent=(4, 3) energy=19 keys=['red_key'] carrying=None items={(4, 0): 'parcel'} doors={(3, 3): 'red'}",
+      "result": "at (4, 2)"
+    },
+    {
+      "percept": "agent=(4, 2) energy=18 keys=['red_key'] carrying=None items={(4, 0): 'parcel'} doors={(3, 3): 'red'}",
+      "result": "at (4, 1)"
+    },
+    {
+      "percept": "agent=(4, 1) energy=17 keys=['red_key'] carrying=None items={(4, 0): 'parcel'} doors={(3, 3): 'red'}",
+      "result": "at (4, 0)"
+    },
+    {
+      "percept": "agent=(4, 0) energy=16 keys=['red_key'] carrying=None items={(4, 0): 'parcel'} doors={(3, 3): 'red'}",
+      "result": "sensor error: try again"
+    }
+  ],
+  "fault_seen": true,
+  "fault_recovered": false
+}
